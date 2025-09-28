@@ -1,0 +1,92 @@
+body {
+  background-image: url('tela3.jpg'); 
+  background-size: cover; 
+  background-repeat: no-repeat; 
+  background-position: center; 
+  margin: 0; 
+  height: 100vh;
+
+  display: flex;              
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+}
+
+
+.card-tela1 {
+    font-family: cursive;
+  background-color: rgba(255, 255, 255, 0.9); 
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+  width: 400px;
+  text-align: center;
+}
+
+.card-tela1 h1 {
+    font-family: 'Times New Roman', Times, serif;
+  color: rgba(41, 71, 121, 0.99);
+  font-size: 48px;
+  margin: 0 0 10px;
+}
+
+.card-tela1 h3 {
+    font-family: 'Times New Roman', Times, serif;
+  color: rgba(41, 71, 121, 0.99);
+  font-size: 24px;
+  margin: 0 0 20px;
+}
+
+.btn-entrar {
+  background-color: rgba(41, 71, 121, 0.99);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: background-color 0.3s ease;
+}
+
+.btn-entrar:hover {
+  background-color: rgba(41, 71, 121, 0.8);
+}
+
+
+.login-container {
+  background-color: rgba(255, 255, 255, 0.9); /* branco translúcido */
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+  width: 320px;
+  text-align: center;
+}
+
+.login-container h2 {
+  color: rgba(41, 71, 121, 0.99);
+  margin-bottom: 20px;
+}
+
+.login-container input[type="password"] {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 20px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.login-container button {
+  background-color: rgba(41, 71, 121, 0.99);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: background-color 0.3s ease;
+}
+
+.login-container button:hover {
+  background-color: rgba(41, 71, 121, 0.8);
+}
